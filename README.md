@@ -88,6 +88,10 @@ The report was implemented in Power BI with Power Query and DAX.
 4. Refresh, review model relationships and validate KPIs against the source data.
 5. Use slicers to explore results by business unit, geography and year.
 
+## Recreate an editable PBIP source project
+
+The historical PBIP entry file is incomplete; the missing report/model folders cannot be recovered from that entry file alone. Use the existing PBIX as the source of truth. Open it in Power BI Desktop on Windows, update the five Excel source locations as needed, refresh and check the KPI totals. Use File → Save as and select Power BI Project (.pbip) where supported. Save the project in a new local directory and retain both generated report and semantic model folders. Do not overwrite the historical PBIX. The generated project should be checked in Desktop before replacing the incomplete entry file.
+
 ## Scope and interpretation
 
 This is an educational portfolio dataset, not a live operational reporting system. The source workbook provenance and redistribution terms have not been independently confirmed; review customer/address fields before reuse or redistribution. Values depend on source data and filter context. Business conclusions should be interpreted within those constraints.
