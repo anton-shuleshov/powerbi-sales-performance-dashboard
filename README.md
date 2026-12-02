@@ -4,7 +4,9 @@
 
 An end-to-end business intelligence project transforming sales transactions and related customer reference tables into an interactive management dashboard. The report combines **data preparation, relationship modeling, KPI validation, and business-oriented visual analysis**—not just chart creation.
 
-![Sales Performance Dashboard](dashbord.png)
+[**Download Power BI report (.pbix)**](Sales_Perfomance_Portfolio.pbix) · [**View PDF report**](Sales_Perfomance_Portfolio.pdf) · [**Source spreadsheets**](Data/)
+
+[![Sales Performance Dashboard](dashbord.png)](dashbord.png)
 
 > **Project type:** Educational data analytics portfolio project  
 > **Author:** Anton Shuleshov  
@@ -68,7 +70,7 @@ The model uses customer and lookup identifiers to connect transactional and desc
 **DAX:** measures for financial, sales and customer performance indicators.  
 **Business intelligence:** KPI selection, performance comparison, interactive reporting and presentation.
 
-This repository does **not** claim SQL, Hive, Pig or R were used to produce this particular dashboard. Those technologies are documented in the relevant projects and coursework.
+The report was implemented in Power BI with Power Query and DAX.
 
 ## Repository files
 
@@ -76,11 +78,11 @@ This repository does **not** claim SQL, Hive, Pig or R were used to produce this
 - `Sales_Perfomance_Portfolio.pdf` — static report.
 - `dashbord.png` — dashboard screenshot (original filename retained for compatibility).
 - `Data/` — educational source spreadsheets.
-- PBIP source files, where included, contain the editable report and semantic model definitions.
+- `Sales_Perfomance_Portfolio.pbip` — retained project entry point only; its referenced `.Report` folder and semantic model are absent. Use the complete PBIX file instead.
 
 ## Reproduce or adapt
 
-1. Download the PBIX or the complete PBIP project and its report/model folders.
+1. Download the [PBIX report](Sales_Perfomance_Portfolio.pbix). The PBIP entry point cannot open on its own.
 2. Open in a recent version of Power BI Desktop.
 3. If refreshing, update Excel source paths in **Transform data → Data source settings** to the location of the files in `Data/`.
 4. Refresh, review model relationships and validate KPIs against the source data.
@@ -88,9 +90,8 @@ This repository does **not** claim SQL, Hive, Pig or R were used to produce this
 
 ## Scope and interpretation
 
-This is an educational portfolio dataset, not a live operational reporting system. Values depend on source data and filter context. Business conclusions should be interpreted within those constraints.
+This is an educational portfolio dataset, not a live operational reporting system. The source workbook provenance and redistribution terms have not been independently confirmed; review customer/address fields before reuse or redistribution. Values depend on source data and filter context. Business conclusions should be interpreted within those constraints.
 
 ---
 
 **Anton Shuleshov** · Business & Data Analytics · Power BI / Data Modeling / ETL
-
