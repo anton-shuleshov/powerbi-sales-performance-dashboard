@@ -94,7 +94,7 @@ The historical PBIP entry file is incomplete; the missing report/model folders c
 
 ## Scope and interpretation
 
-This is an educational portfolio dataset, not a live operational reporting system. The source workbook provenance and redistribution terms have not been independently confirmed; review customer/address fields before reuse or redistribution. Values depend on source data and filter context. Business conclusions should be interpreted within those constraints.
+This is an educational portfolio dataset, not a live operational reporting system. The author confirms permission to publish the supplied portfolio data; any real personal identifiers in customer/address fields require separate privacy review. Values depend on source data and filter context. Business conclusions should be interpreted within those constraints.
 
 ---
 
