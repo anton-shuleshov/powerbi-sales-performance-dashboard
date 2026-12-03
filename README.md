@@ -103,3 +103,9 @@ This is an educational portfolio dataset, not a live operational reporting syste
 ## Source languages
 
 This historical dashboard is distributed as a binary PBIX. Its DAX and Power Query definitions are embedded in that file, so GitHub may show no language breakdown. The incomplete PBIP entry file is not a substitute for the full model.
+
+## Maintenance and verification
+
+[![Portfolio file integrity](https://github.com/anton-shuleshov/powerbi-sales-performance-dashboard/actions/workflows/portfolio-integrity.yml/badge.svg)](https://github.com/anton-shuleshov/powerbi-sales-performance-dashboard/actions/workflows/portfolio-integrity.yml)
+
+The complete PBIX is the recommended deliverable. The retained PBIP entry point is intentionally incomplete; the current review did not independently verify Desktop rendering or source refresh. Run `python scripts/validate_portfolio.py` for read-only file and source checks. The workflow does not execute the Power BI engine, and its status is not a guarantee of KPI correctness. Historical source files and reports have not been altered in this audit.
