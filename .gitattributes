@@ -1,0 +1,3 @@
+# The main report is a binary PBIX, not a textual source language.
+# PBIP entry-point metadata is not analytical code.
+*.pbip -linguist-detectable
