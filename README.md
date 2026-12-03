@@ -99,3 +99,7 @@ This is an educational portfolio dataset, not a live operational reporting syste
 ---
 
 **Anton Shuleshov** · Business & Data Analytics · Power BI / Data Modeling / ETL
+
+## Source languages
+
+This historical dashboard is distributed as a binary PBIX. Its DAX and Power Query definitions are embedded in that file, so GitHub may show no language breakdown. The incomplete PBIP entry file is not a substitute for the full model.
